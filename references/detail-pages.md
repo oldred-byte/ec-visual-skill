@@ -48,10 +48,10 @@ Detail pages are content-led. Before writing prompts:
 
 1. Use `input-routing.md` to decide whether screen messages come from complete user facts, partial user facts, or conservative category/visible inference.
 2. Capture user-provided screen directions. If they exist, keep them and improve each screen's expression rather than replacing the structure.
-3. Use `input-routing.md` to build a consumer-angle map for category anxieties, buyer desires, safe wording boundaries, and evidence moments.
+3. 用 `input-routing.md` 的品类分析建立消费者视角表。先把影响购买的本款依据分配到合适的屏，再选镜头。默认可在 D03–D04 解释主卖点的成分、结构或设计依据，D07–D08 交代实际使用价值、参数及条件，D09 呈现已有的品质依据。按品类和已定方向调整，不强填栏目。
 4. Use `visual-proof-grammar.md` to write a Picture Solo Statement for each of the 10 screens.
 5. Use `message-picture-patterns.md` to find a picture pattern for each screen's message. Apply each pattern's product-presence rule — many screens will have NO packaging.
-6. Use `visual-dna.md` to decide which 2-4 reference DNA elements each screen carries (light, type, density, mood only — NOT scene/setting). Apply Scene Cap (≤3 of 10 may use any one reference-scene element).
+6. Use `visual-dna.md` to decide which 2-4 reference DNA elements each screen carries (light, type, layout relationships, density, mood — NOT scene/setting). Apply Scene Cap (≤3 of 10 may use any one reference-scene element).
 7. Use `color-adaptation.md` to apply supplied brand colors or product-first colors consistently.
 8. Output the **10-Screen Main-Visual Diversity Board** below. Reject the plan and regenerate if main-visual overlap exceeds the threshold.
 
@@ -65,7 +65,7 @@ Output this table:
 
 | Screen | Role | Fixed direction | Message | Pattern (library) | Picture Solo Statement | Main visual (one-line scene) | Scene setting | Main subject | Composition | Product presence | Draft copy (consumer voice) | Claim boundary |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| D01 | hero | ... | ... | closing-set / hero | "The picture is ..., with text hidden it shows ..." | ... | ... | ... | ... | hero | 主文案 + 可选副文案 | ... |
+| D01 | hero | ... | ... | closing-set / hero | "The picture is ..., with text hidden it shows ..." | ... | ... | ... | ... | hero | 一条双段式主标题，必要时另注规格或限定说明 | ... |
 | D02 | pain/scene | ... | ... | scene-fit / sensory-result | "..." | ... | ... | ... | ... | small / none | ... | ... |
 | D03 | selling A | ... | ... | multi-variant / natural-ingredients / etc. | "..." | ... | ... | ... | ... | none / partial | ... | ... |
 | D04 | selling B | ... | ... | mechanism / soft-material / etc. | "..." | ... | ... | ... | ... | none / partial | ... | ... |
@@ -75,6 +75,8 @@ Output this table:
 | D08 | detail/craft | ... | ... | micro-material / parameter | "..." | ... | ... | ... | ... | partial | ... | ... |
 | D09 | trust | ... | ... | trust / quality-basis | "..." | ... | ... | ... | ... | medium / partial | ... | ... |
 | D10 | closing | ... | ... | closing-set | "..." | ... | ... | ... | ... | hero / set | ... | ... |
+
+**品类内容检查**：主卖点有依据时，哪一屏讲清它如何实现、对买家有什么用？影响选择的已知规格、适用限制是否遗漏？若被重复的外观、认款或场景挤掉，先调整分屏。资料不足时在摘要标明缺口，禁止用画面代替证据。
 
 **Diversity check**: scan the scene setting + main subject + composition columns. At least 7 of the 10 screens must have a unique combination. If 4 or more screens share all three, the plan fails — pick different patterns.
 
@@ -102,7 +104,7 @@ Only after the unified approval (head images + detail pages together) passes may
 - **No icons, no pictograms, no badge ribbons, no feature-icon rows, no ingredient bubbles, no decorative arc systems.** See `visual-proof-grammar.md` No-Icon Rule. The user will add icons later in their own pipeline if needed.
 - Use real usage logic: if a benefit is felt in use, show use; if a benefit is technical, show mechanism; if a benefit is trust, show proof without fake certifications; if a benefit is ingredient/sensory, show the ingredient/sensory moment without packaging.
 - When user facts are missing, use visible or category-generic benefits only. Do not turn a generic detail page into unsupported technical claims.
-- For final image generation, use normal commercial detail-page typography. Include the amount of Chinese copy the screen naturally needs, with clear hierarchy, readable type sizes, organized modules, and poster/detail-page spacing.
+- For final image generation, use normal commercial detail-page typography. Use the detail-page copy specified in SKILL.md, with clear hierarchy, readable type sizes, organized modules, and poster/detail-page spacing.
 - The product/packaging does NOT appear by default. Each screen decides packaging presence based on its message and the pattern's rule.
 
 ## Planning Approval Gate (part of the unified approval gate)
@@ -170,7 +172,7 @@ Avoid unsupported claims such as UV rating, windproof level, water-repellent coa
 
 Use columns:
 
-| Screen | Role | Fixed direction | Message source | Consumer-facing expression | Visual evidence | Main subject | Product exposure | Proof form | Density | Reference weight | DNA carried | Main copy | Supporting copy | Claim boundary | Why it proves the copy |
+| Screen | Role | Fixed direction | Message source | Consumer-facing expression | Visual evidence | Main subject | Product exposure | Proof form | Density | Reference weight | DNA carried | Main copy | Specs or qualifications if needed | Claim boundary | Why it proves the copy |
 
 ## Detail Prompt Must Include
 
@@ -178,7 +180,7 @@ Use columns:
 - One independent detail-page screen only, ready to save as a numbered final file.
 - **Picture Solo Statement** (the one-line "the picture is X, with text hidden it shows Y") at the top of the prompt.
 - **Consumer-voice copy lock**: all copy in this screen passes the "so what?" test — written from the consumer's perspective, no manufacturer/spec-sheet voice.
-- Reference-role rules: inherit light, type, density, mood only — NOT scene/setting.
+- 竖图排版。按本屏的主角和动作重新分配文字区与留白。写明双段主标题是否换行、换行位置、对齐边及与焦点的间距。必要限定紧邻对应内容。相邻屏以字形、边距或色面呼应，随叙事改变景别和疏密。
 - Brand/product-adapted color palette.
 - Scene/use logic check.
 - Chosen message-picture pattern and the pattern's product-presence rule.
@@ -189,7 +191,7 @@ Use columns:
 - Visual distance note: how this screen's main visual differs from adjacent screens.
 - Model source and model-consistency lock when people appear.
 - Exact Chinese copy (consumer voice).
-- Complete model-native Chinese typography: title, subtitle, optional short support copy. No icons.
+- Complete model-native Chinese typography: one two-part headline, no subtitle by default. Include necessary specifications or qualifications. No icons.
 - **Explicit anti-icon line**: "no icons, no pictograms, no badge ribbons, no feature-icon rows, no ingredient bubbles, no decorative arc systems".
 - No copied brand/price/logo/certification.
 
@@ -205,15 +207,15 @@ screen.
 
 Final detail pages must rely entirely on the image model for visuals, Chinese text, typography, and commercial layout. Do not reserve blank text areas for later local overlay. Do not add, correct, replace, or repair titles, subtitles, labels, cards, annotations, or paragraphs with deterministic local layout tools.
 
-Because final text is model-native, write prompts as complete detail-page layout directions: title hierarchy, subtitle rhythm, selling modules, annotations, proof blocks, spacing, alignment, and readable commercial typography. Use as much Chinese copy as the screen naturally needs. If generated Chinese or typography is unsatisfactory, regenerate with clearer hierarchy, font attitude, spacing, and module layout constraints instead of switching to local overlay.
+Because final text is model-native, write prompts as complete detail-page layout directions: headline hierarchy, phrasing and line breaks, selling modules, annotations, proof blocks, spacing, alignment, and readable commercial typography. Keep the planned headline and any necessary specifications or qualifications. If generated Chinese or typography is unsatisfactory, regenerate with clearer hierarchy, font attitude, spacing, and module layout constraints instead of switching to local overlay.
 
 ## Detail-Page Generation Protocol
 
 For actual deliverables, run the detail pages as a numbered queue:
 
-1. Generate `D01` as one strict 3:4 hero screen.
-2. Save it to `<task-folder>/详情页/01-*.png`.
+1. For a complete set, start with the representative detail screen selected under Key Sample Selection in `production-loop.md`. For a detail-only set start with D01 unless another sample was chosen. Generate the selected screen as one independent 3:4 image.
+2. Save it to `<task-folder>/详情页/NN-*.png` using its original two-digit screen number.
 3. Check 3:4 ratio, product accuracy, screen role, narrative fit, copy readability, and claim safety.
-4. Regenerate `D01` until it passes or record the blocker.
-5. Repeat the same one-screen loop for `D02` through `D10`.
+4. Regenerate the selected screen until it passes or record the blocker.
+5. For a complete set, STOP until the user approves both this sample and H01. Then process remaining requested screens in order, skipping the approved sample.
 6. After all ten independent files pass, create a contact sheet for review.

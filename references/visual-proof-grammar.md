@@ -12,12 +12,14 @@ Planning order:
 4. Who or what should be the main subject: full product, product detail, body part, ingredient, raw material, mechanism, result state, scene, or set?
 5. **Does this picture actually need the product/packaging?** If no, the product does not appear. (Product-Presence Rule)
 6. Does that picture need a model, ingredient scene, macro detail, mechanism diagram, comparison, parameter layout, or lifestyle use?
-7. Which reference DNA elements (light, type, density, mood) can support that proof without overriding the picture?
+7. Which reference DNA elements (light, type, layout relationships, density, mood) can support that proof without overriding the picture?
 8. What should be excluded because it distracts from or weakens the proof?
 
 Do not add a model, scene, badge, macro, chart, or any icon-shaped element unless it helps prove the message.
 
 ## Picture Solo Test (hard gate)
+
+对成分、内部构造或性能参数，先分清画面能表现的内容和需要资料佐证的事实。遮字检查只检验可见部分。比如电池使用场景可体现续航需求，具体时长及测试条件须有同款资料并准确标明。示意图不充当测试证据。
 
 Before writing any prompt, write one sentence in this exact shape:
 
@@ -199,7 +201,7 @@ Assign product exposure before writing each prompt:
 | Medium product in use | Operation, carry, wearing, storage, scene proof | Product may still crowd out the actual experience |
 | Partial product crop | Contact points, blade head, nozzle, earbud, button, interface, material detail | Crop must stay identifiable and accurate |
 | Small context product | Result, body state, scene fit, lifestyle proof | Product may become too hidden for commerce if overused |
-| Mechanism/transparent/cutaway | Technical proof, structure, airflow, power path, internal parts | Do not invent internal structure without product facts or visual reference |
+| Mechanism/transparent/cutaway | Technical proof, structure, airflow, power path, internal parts | Show only structures confirmed by same-model documentation or actual product images |
 
 The strongest visual proof may require low product exposure. Do not force the product larger if doing so weakens the screen's message.
 
@@ -260,6 +262,6 @@ Every prompt should include:
 - Main subject and product exposure level (explicit: hero / medium / partial / small / none — and "none" is a valid, common choice).
 - Density level.
 - Whether people are needed and what interaction is plausible.
-- Visual DNA elements to carry from the reference (light, type, density, mood only — NOT scene/setting elements).
+- Translate selected visual DNA into this image’s light, typography, text grouping, alignment, spacing and focal hierarchy. Use the layout decisions from `visual-dna.md` within the planned composition.
 - **Explicit anti-icon line**: "no icons, no pictograms, no badge ribbons, no feature-icon rows".
 - Elements to avoid because they do not prove the message or would repeat another output.

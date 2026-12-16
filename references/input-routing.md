@@ -4,21 +4,25 @@
 
 Before planning visuals, decide how much product information the user supplied and how strictly it should control the visual story. Do not let the default 5-head-image or 10-detail-page structure invent facts that the product image or user materials do not support.
 
-## Image-Only Intake Question
+## 品类与产品分析（分屏前必做）
 
-If the user uploads product/reference image(s) but provides no product facts, selling points, parameters, target users, brand colors, or document, do not plan immediately. Ask one concise intake question before planning or generation unless the user explicitly says to skip questions or generate directly.
+从该品类产品经理和电商策划的角度，先看完本款实拍、包装、说明和用户要求。围绕主卖点问两个问题：买家为什么在意？本款靠什么实现，依据在哪里？没有指定主卖点时，从品类的购买顾虑和已知事实中找出最值得讲的理由。
 
-Use this meaning, adapted to the user's language:
+**按品类选问题。** 从成分或材料、配方或工艺、内部结构、硬件配置、功能设计、性能参数、使用限制和品质保障中，筛选会影响购买决定的内容。以下只是候选方向，其他品类按同样方法推导，无需逐项问完或每项单独占屏。
 
-"Do you have any other information to add, such as selling points, product information, parameters, brand colors, or a product document? If yes, please upload or send it. If not, I will produce the head images/detail pages from the product image, reference image, and my category understanding."
+- 洁面主打敏感肌可用，先核对适用说明、清洁体系、配方设计与温和性测试。有成分表可以讲用了什么，单个成分不能证明整款温和。
+- 耳机主打强劲低音，优先查发声单元、振膜、音圈、声学结构或调音资料。无线款再考虑电池、续航及测试条件。容量不能推出播放时长，单元尺寸不能单独证明低音表现。
+- 果泥主打不添加，核对具体排除项、配料表、加工方式和适用月龄。保留限定范围，包装水果插画不能证明含量。
 
-After the user answers:
+**分清依据。** 在原卖点库里区分用户明确提供、同款资料、实拍可见、品类推测和缺失。营销主张与技术依据分开核对。确认某项利益并不等于确认了背后的原料、结构或因果关系。保留型号、版本、单位和测试条件。资料冲突时指出差异，未澄清的部分不进入成稿。
 
-- If they provide information or a document, route it through the completeness rules below.
-- If they say no, continue with the Missing Information route.
-- If they do not answer but explicitly asked to proceed, continue with the Missing Information route and state that assumptions are based only on the images.
+**集中问一次。** 只有图片时，结合品类询问主卖点和最有用的资料。已有部分信息时，仅在缺口会改变核心表达或重要购买判断时，说明缺什么、关系到哪一点，优先请用户直接给配料表、规格页或说明书等现有材料。与原有资料问题合并，不重复问已知项。资料充分直接继续。用户说没有、跳过提问或直接做，就按现有信息继续。
 
-Ask once. Do not repeatedly block the workflow for optional information.
+首次询问时，把资料用途和可先做初稿的选择一起说清楚。按品类替换示例，只列相关的缺项（如合金材质、配方成分或硬件配置），不另开一轮提问。
+
+> 这款产品最想突出什么卖点？如果有产品参数、材质或核心配置等资料，可以一起发我，直接发规格表或说明书也行。这样我能把卖点写得更准确，画面细节也更贴近实物。暂时没有也没关系，我可以根据现有图片和信息先做一版方案给你看。
+
+**带入策划。** 先记录“购买问题 → 本款事实及来源 → 能说明的价值 → 适合的画面”，再分配主图和详情屏。交表时在原有摘要中简列关键依据对应的屏号及重要缺口，缺口只作策划备注。已有可靠依据的关键点要讲清。无依据的部分只用可见特征或真实使用情境，不虚构参数、实验、剖面或功效，不靠反复讲包装凑屏。已锁定结构内优先就近安排，确实放不下时说明取舍，不改用户指定顺序。
 
 ## Check For Key Product Information
 
@@ -32,7 +36,7 @@ After inspecting the product image(s) and reference image(s), check whether the 
 - Claims that require evidence, such as ratings, certifications, official status, medical/health effects, waterproof level, sun protection, anti-bacterial rate, or test data.
 - Any fixed page/screen structure, such as "these 10 screens are already decided" or a per-screen direction list.
 
-If the user provides no extra information, or asks to proceed directly, continue without blocking. Use visible evidence and category-generic empathy only.
+If the user has no more information or wants to proceed directly, keep supplied facts and use only visible evidence and ordinary use scenarios to fill gaps.
 
 ## Preserve Existing Screen Directions
 
@@ -101,9 +105,9 @@ Build a short selling-point bank before planning images:
 
 | Point | Source | Claim safety | Buyer meaning | Best proof direction |
 |---|---|---|---|---|
-| Supplied or inferred point | user/doc/visible/category-generic | safe/risky/unsupported | why the buyer cares | scene/macro/mechanism/comparison/parameter/trust |
+| Product point or buyer question | user / same-model document / visible / category inference / missing | supported scope or unresolved gap | why the buyer cares | evidence and visual treatment, or omit |
 
-Use this bank to decide which points deserve head images and which belong in detail-page screens. If there are fewer strong points than default screens, combine or simplify screens instead of inventing claims.
+Use this bank to decide which points deserve head images and which belong in detail-page screens. If distinct reasons run short, vary the buyer question or simplify the presentation. Suggest merging only when necessary and preserve the requested count unless the user agrees.
 
 ## Consumer-Angle Map
 

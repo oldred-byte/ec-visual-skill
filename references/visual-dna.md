@@ -37,8 +37,7 @@ Before planning outputs, extract a compact visual DNA contract from the stronges
 
 - Commercial genre: marketplace conversion, premium poster, lifestyle campaign, technical proof, ingredient/science, editorial fashion, food appetite, etc.
 - Color relationship: contrast level, warm/cool balance, accent placement, background/material relationship. Do not treat this as permission to copy hues.
-- Typography attitude: bold sparse headline, dense selling labels, technical annotations, premium wordmark behavior, soft lifestyle copy, etc.
-- Layout rhythm: large whitespace, centered hero, diagonal division, stacked cards, bottom strip, modular proof grid, product-and-copy balance.
+- 字体与版式。由参考分析选出贯穿全套的字形、层级、对齐习惯和间距关系。区分整套共用的规律与随内容变化的字块宽度、留白方向、主体位置和裁切。
 - Light and material: glossy, matte, metallic, soft daylight, hard studio, translucent, wet, clinical, warm premium, technical glow.
 - Camera language: macro, flat lay, low angle, close foreground, product hero, portrait scene, documentary scene, controlled product render.
 - Graphic devices: icons, labels, arrows, ingredient bubbles, line annotations, numbers, table lines, frames, capsules, proof blocks.
@@ -50,6 +49,12 @@ Then decide:
 - Can vary by screen:
 - Must not copy:
 - What would make the set feel scattered:
+
+### 把设计关系写进每张图
+
+在原策划表的构图栏或主画面栏，用一句话说清这张图先看哪里、文字组落在哪里、靠什么边界或空隙与主体建立联系。写提示词时用本品的实际轮廓、文案长度和画幅重新描述这些关系，让画面离开参考图也能被理解。只写本张用得上的决定。
+
+例如，参考中两行紧排的标题与细长瓶身共用中轴，字组下方的空白把视线引到瓶口。换成宽袋，继续让字组中心对准袋盖，需要换行时按新文案的语义断开，给袋肩两侧留空。换成手部操作特写，动作占据中央时，可让字组退到一侧干净的背景，保留紧凑行距和组外留白。不要为复刻原位置挤压商品、缩小文字或改写已确认文案。
 
 ## Reference Weight Routing
 
@@ -79,7 +84,7 @@ For every planned output, state which 2-4 DNA elements it carries. If a screen c
 A coherent set should share:
 
 - Product/brand color system.
-- Typography attitude and hierarchy logic.
+- Typography, hierarchy, alignment and spacing relationships.
 - Light/material world.
 - Similar commercial temperature.
 - A small set of recurring graphic devices.

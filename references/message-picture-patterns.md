@@ -8,6 +8,8 @@ This library is the most direct cure for "图不达意 / picture doesn't convey 
 
 ## How To Use
 
+先核对本款资料再选画面。原料静物、爆炸图、剖面和技术示意只呈现已确认内容。产品外观、调性图或下方范例不能作为内部构造依据。仅确认部件名称时，不画未经确认的内部布局。没有相应证据就改用实际场景或可见细节。画面可以解释已知信息，不能自行证明未添加、适用性或实测性能。
+
 For each planned output:
 
 1. Identify the screen's core message.

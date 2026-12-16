@@ -14,8 +14,8 @@
 
 Before writing prompts:
 
-1. Use `input-routing.md` to build the selling-point bank and decide which facts are supplied, inferred, or unsupported.
-2. Use `visual-dna.md` to decide the head-image reference weight and which visual DNA elements should carry across the 5 images. Apply the **Reference Is Language, Not Scene** rule — inherit light/type/density/mood only, never inherit specific scene elements.
+1. Use the category analysis and selling-point bank in `input-routing.md`. Lead with the primary buyer benefit. For H02–H04, prefer distinct, supported reasons to buy, including the relevant product design behind that benefit when known.
+2. Use `visual-dna.md` to decide the head-image reference weight and which visual DNA elements should carry across the 5 images. Apply the **Reference Is Language, Not Scene** rule — carry light, type, layout relationships, density and mood, never inherit specific scene elements.
 3. Use `visual-proof-grammar.md` to write a Picture Solo Statement for each of the 5 images.
 4. Use `message-picture-patterns.md` to find a picture pattern for each image's message. Apply each pattern's product-presence rule.
 5. Output the **5-Image Main-Visual Diversity Board** below. Reject the plan and regenerate if main-visual overlap exceeds the threshold.
@@ -132,7 +132,7 @@ Each selling image must prove one claim. Choose the proof form by matching the m
 
 Do not invent numeric data. If a chart is useful but no number is provided, use qualitative labels instead.
 
-If the selling point naturally calls for a macro, mechanism, ingredient scene, comparison, or parameter proof, use that proof even when the reference image uses a different composition. The reference should shape light, type, rhythm, or mood only; it should NOT override the proof the message needs, and it should NOT impose its scene.
+If the selling point naturally calls for a macro, mechanism, ingredient scene, comparison, or parameter proof, use that proof even when the reference image uses a different composition. The reference should shape light, type, layout relationships, rhythm, or mood; it should NOT override the proof the message needs, and it should NOT impose its scene.
 
 Each of H02, H03, H04 must use a different pattern. Three selling-point images all using "product centered with different headline" is a planning failure even if each has the right copy.
 
@@ -165,7 +165,7 @@ Use columns:
 - **Consumer-voice copy lock**: all copy in this image passes the "so what?" test — written from the consumer's perspective, no manufacturer/spec-sheet voice.
 - Brand/product-adapted color palette.
 - Whether first-image reference skeleton is used or default skeleton is used.
-- Visual DNA notes: light behavior, typography attitude, density rhythm, commercial temperature. NOT scene/setting elements.
+- 方图排版。把选定的光色、字体与图文关系写成缩略图也能辨认的层级。说明标题组与主体的相对大小、对齐依据和留白。已有辅助信息按阅读顺序成组，不能挤占商品识别区。
 - **Scene element note**: if this image uses a reference-scene element, name it and confirm it's within the 1-of-5 budget; if not, state "no reference-scene elements used".
 - Chosen message-picture pattern and pattern's product-presence rule.
 - Chosen proof form and density level.
@@ -190,5 +190,5 @@ For actual deliverables, run the head images as a numbered queue:
 2. Save it to `<task-folder>/主图/01-*.png`.
 3. Check product accuracy, square ratio, copy readability, and click-image role.
 4. Regenerate `H01` until it passes or record the blocker.
-5. Repeat the same one-image loop for `H02` through `H05`.
+5. For a complete set, hold H02–H05 until the user approves H01 and the representative detail sample together per `production-loop.md`. Reuse the approved H01. Run the same loop for the remaining requested head images.
 6. After all five independent files pass, create a contact sheet for review.

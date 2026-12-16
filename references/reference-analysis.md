@@ -35,20 +35,23 @@ Do not let that sentence become a generic-template excuse. "Borrowing poster moo
 
 Before planning images, write a short flavor contract for the strongest reference image. For set-wide consistency and per-screen reference weight, also use `visual-dna.md`.
 
-Analyze these dimensions:
+以商业视觉设计师和艺术指导的视角先看整体，再看局部。先把参考图缩小，辨认最先被看见的形状、第二个落点和视线停留的区域。放大后再找出形成这种顺序的具体设计。
 
 - Commercial genre: marketplace conversion, premium poster, lifestyle campaign, technical proof, ingredient/science, editorial fashion, etc.
 - Camera attitude: low angle, close foreground object, heroic scale, flat product catalog, macro, documentary scene, etc.
 - Human-product relationship: hand-held dominance, person behind product, product as accessory, product in use, product as object only.
-- Spatial tension: large whitespace, extreme crop, crowded modules, floating object, foreground/background depth.
-- Typography behavior: oversized brand type, sparse headline, dense selling tags, poster-style bottom wordmark, small technical labels.
+- 构图与边界。把标题组、主体和背景看作几块形状，比较宽窄、占幅、重心与前后遮挡。沿文字起止边、主体轮廓和画幅四边找出共同的对齐线或中轴。哪里刻意越界、错位或裁切？它怎样平衡另一侧的视觉重量？
+- 文字与分组。看字形气质、粗细、字宽、字号层级、字距、行距和语义断行。比较行与行、组与组、字块与主体的间距，判断哪些信息应该一眼读成一组。
+- 留白与疏密。辨认空白的形状与开口方向，哪些地方集中、哪些地方舒展。留白怎样分开信息、托住标题或给人物视线与动作留出空间？
 - Emotional temperature: clean, confident, playful, clinical, warm, high-energy, calm, premium, cheap-promotional.
-- Material/light: glossy, matte, metallic, soft daylight, hard studio, translucent, wet, rain, etc.
+- 光色与材质。看大色面、强调色的面积和明暗对比，结合高光、反射、投影判断光向与软硬。观察光线如何把文字、产品轮廓与背景分开，如何突出材料质感。
 - Information density: restrained poster, strong e-commerce, dense proof page, low-copy mood image.
+
+挑出最能解释这张图为什么好看的关系。试想把标题移开、把空隙拉平或把对比减弱，哪里会失去吸引力？在原视觉摘要中简写“原图可见关系 → 视觉作用 → 本品如何重建”。以相对尺度描述，估算要注明。参考无字或只有色彩信息时，只提取可见部分，另说明本品的排版选择，不猜字体名或精确数值。
 
 Then decide:
 
-- Must preserve (light/type/density/mood — language only):
+- Must preserve (light, typography, layout relationships, density, mood):
 - Can adapt:
 - Must NOT preserve (specific scene elements — see Reference Is Language Not Scene):
 - What would make the output lose the flavor:
@@ -57,7 +60,7 @@ Then decide:
 
 The flavor contract captures the reference's visual **language**. It does NOT capture the reference's **scene**. These are separate dimensions:
 
-- **Language** (inheritable): light behavior, typography attitude, density rhythm, commercial temperature, module rhythm, color relationship logic.
+- **Language** (inheritable): light behavior, typography, alignment, grouping, negative space, density rhythm, commercial temperature, module rhythm, color relationship logic.
 - **Scene** (NOT inheritable by default): specific fabric, specific surface, specific location, specific background pattern, specific decorative props.
 
 When writing the flavor contract, explicitly list the reference's scene elements separately and mark them as "may appear in at most 30% of outputs". This prevents the model from defaulting to "use the reference's scene everywhere".
@@ -196,6 +199,7 @@ Ask:
 - Did the product-human relationship survive when it was important?
 - Is the product-human interaction believable for this exact product category, or did we copy a pose from the reference that only made sense for the reference product?
 - Did information density drift too high or too low?
+- 缩小对照时，第一眼的焦点、图文主次和留白节奏是否保住了原先选定的效果？放大后，字组是否聚拢、边距与对齐是否有意，断句、间距与轮廓是否造成误读或挤压？区分主动破格与意外贴边。
 - Did safety rules remove claims but also flatten the visual idea?
 - Are we using scene clichés instead of the reference's creative method?
 - **Did we accidentally copy the reference's specific scene elements (fabric, surface, location) across most/all outputs?** If yes, this is the #1 root-cause failure mode. Re-plan with the Scene Cap rule.
